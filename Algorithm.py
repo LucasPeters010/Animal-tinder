@@ -19,7 +19,7 @@ for prey in animaldata:
     animal_scores[name] = score
 
 
-swipes = {}
+swipes = []
 
 
 
@@ -33,9 +33,13 @@ for name, score in sorted(animal_scores.items(), key=lambda item: item[1], rever
             break
         print("Only y or n please")
 
-    swipes[name] = swipe_answer
+    swipes.append({"animal": name, "swipeanswer": swipe_answer}) 
 
-print(swipes)
+with open("swipes.csv", "w", newline = '' ) as cvsfile:
+    fieldsnames = ["animal", "swipeanswer"]
+    writer = csv.DictWriter(cvsfile, fieldnames=fieldsnames)
+    writer.writeheader()
+    writer.writerows(swipes)
 
     
     
