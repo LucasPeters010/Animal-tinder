@@ -44,12 +44,16 @@ def rel_size(predator, prey):
     return prey.get("weight") / predator.get("weight")
 
 def suitability(predator, prey, weights):
-    payoff = clamp(rel_size(predator, prey) * 100, 0, 100)
+    payoff = clamp(rel_size(predator, prey) / 0.2 * 100, 0, 100) #20% is already enough meat, 0.2 compensates for this making 20% of the predator's meat enough.
+    if prey.get("diet") == "meat": #Other carnivores have a greater risk to hunt, so the payoff is less.
+        payoff = payoff / 2
 
     rf = risk_factors(predator, prey)
 
     total_risk = rf.get('size') * weights.get('size') + rf.get('defense') * weights.get('defense') + rf.get('speed') * weights.get('speed') + rf.get('toughness') * weights.get('toughness')
     risk = total_risk / sum(weights.values()) #Divide it by total amount of weights there is.
+
+
 
     return clamp((payoff - risk + 100) / 2, 1, 100)
 
