@@ -1,0 +1,201 @@
+id,species,weight,diet,build,environment,defense,toughness,file,credit,license,source
+1,lion,150,meat,cat,savannah,70,20,photos/001.jpg,Wayne Godbehere,CC BY-NC,https://www.inaturalist.org/observations/4f3d8413-e16d-4868-9222-9d5a31da4ced
+2,zebra,300,plants,hoofed,savannah,25,20,photos/002.jpg,Carlos Galindo-Leal,CC BY-NC,https://www.inaturalist.org/observations/02c39fe0-197c-4477-b163-9dde52a9f74a
+3,gazelle,24,plants,hoofed,savannah,25,20,photos/003.jpg,Annika Lindqvist,CC BY,https://www.inaturalist.org/observations/60135d23-5b5d-4e52-b89f-16aea0e9ed6d
+4,crocodile,95,meat,crocodile,savannah,95,80,photos/004.jpg,Russ Hoverman,CC BY-NC,https://www.inaturalist.org/observations/23a760cf-a5ca-4ed4-94b9-f8b4e25397ab
+5,elephant,4500,plants,elephant,savannah,25,20,photos/005.jpg,Claude Kolwelter,CC BY,https://www.inaturalist.org/observations/bcf703f0-6ae2-499c-91b7-0542bccadd15
+6,buffalo,647,plants,hoofed,savannah,80,20,photos/006.jpg,Antonio Xeira,CC BY-NC,https://www.inaturalist.org/observations/ddfd687d-bfab-4ff6-b48b-76bd8a070048
+7,warthog,92,plants,pig,savannah,60,20,photos/007.jpg,rstankiewicz,CC BY-NC,https://www.inaturalist.org/observations/01655c1a-1b27-49a3-a271-ab5b39dc4bec
+8,giraffe,800,plants,hoofed,savannah,25,20,photos/008.jpg,Tom,CC BY-NC,https://www.inaturalist.org/observations/02b43d7b-edd5-45d5-abbb-957e785e2c8f
+9,cheetah,51,meat,cat,savannah,50,20,photos/009.jpg,Jenny Donald,CC BY-NC,https://www.inaturalist.org/observations/2c650f9b-d953-4a83-9834-544ea14b03ac
+10,leopard,54,meat,cat,both,50,20,photos/010.jpg,Ray Turnbull,CC BY-NC,https://www.inaturalist.org/observations/ec53c1e6-6de8-4418-8108-36e717bdff91
+11,spotted hyena,63,meat,dog,savannah,55,20,photos/011.jpg,Andy Pearce 🕊,CC BY-NC,https://www.inaturalist.org/observations/b9119431-462f-4702-a3d0-fcb82d49bd84
+12,grant's gazelle,61,plants,hoofed,savannah,50,20,photos/012.jpg,mikeloomis,CC BY-NC,https://www.inaturalist.org/observations/5534f487-cdb9-4357-9d7e-77d9a7b9c7f2
+13,aardwolf,8.1,meat,dog,savannah,15,20,photos/013.jpg,Shaun Swanepoel,CC BY,https://www.inaturalist.org/observations/c9feb1bb-8cbb-4909-b715-eece3afe1257
+14,african wild dog,24,meat,dog,savannah,50,20,photos/014.jpg,Alena Dehm,CC BY-NC,https://www.inaturalist.org/observations/887af095-1f82-48fd-9048-c3281803e034
+15,black-backed jackal,8.2,meat,dog,savannah,40,20,photos/015.jpg,Mikael Bauer,CC BY-NC,https://www.inaturalist.org/observations/879d76ff-c2ec-4c7e-942d-11ebb9d18b4d
+16,side-striped jackal,10.3,meat,dog,savannah,40,20,photos/016.jpg,James McCulloch,CC BY-NC,https://www.inaturalist.org/observations/734b96e4-a1c5-49bc-bd42-05383dfe196d
+17,bat-eared fox,4.2,meat,dog,savannah,20,20,photos/017.jpg,Carmelo López Abad,CC BY-NC,https://www.inaturalist.org/observations/eef4d10f-a566-464b-aa94-2c99a8b572f0
+18,caracal,14.0,meat,cat,savannah,45,20,photos/018.jpg,Justin Ponder,CC BY,https://www.inaturalist.org/observations/391dceca-8a35-4784-86a8-8a75f80839ad
+19,serval,12.0,meat,cat,savannah,40,20,photos/019.jpg,nursenen,CC BY-NC,https://www.inaturalist.org/observations/35cbf6d0-6a20-4363-b6b0-a78529242029
+20,black rhinoceros,996,plants,rhino,savannah,90,50,photos/020.jpg,Gerhard Diedericks,CC BY-NC,https://www.inaturalist.org/observations/8de90e35-b48c-4802-92ae-44d0841189c9
+21,white rhinoceros,2230,plants,rhino,savannah,90,50,photos/021.jpg,cauta,CC BY-NC,https://www.inaturalist.org/observations/58082c79-0cb3-4959-8a5d-85286783cd83
+22,hippopotamus,2640,plants,hippo,savannah,90,40,photos/022.jpg,brian fisher,CC BY-NC,https://www.inaturalist.org/observations/2c0b5eed-6f02-46ce-a2c3-cd047144e97f
+23,blue wildebeest,180,plants,hoofed,savannah,65,20,photos/023.jpg,Claude Kolwelter,CC BY,https://www.inaturalist.org/observations/0cf04d78-c493-4857-9c3f-ba2904d941a7
+24,black wildebeest,132,plants,hoofed,savannah,65,20,photos/024.jpg,Jean Audissou,CC BY-NC,https://www.inaturalist.org/observations/f3f42fe9-2a61-47fa-80b6-85495650ef66
+25,impala,52,plants,hoofed,savannah,25,20,photos/025.jpg,margot_oorebeek,CC BY-NC,https://www.inaturalist.org/observations/3c878256-fee9-4acd-8651-ac091dfb5c15
+26,hartebeest,159,plants,hoofed,savannah,60,20,photos/026.jpg,James McCulloch,CC BY-NC,https://www.inaturalist.org/observations/c109d7dd-fd5a-4c3d-9669-bd03215f393f
+27,topi,119,plants,hoofed,savannah,55,20,photos/027.jpg,danpatrick,CC BY,https://www.inaturalist.org/observations/502fa32f-46e6-4965-bc53-e4a4ec58403d
+28,blesbok,84,plants,hoofed,savannah,55,20,photos/028.jpg,Octávio Mateus,CC BY-NC,https://www.inaturalist.org/observations/80357e2f-92f2-4c8a-83da-e793e0902a9c
+29,springbok,34,plants,hoofed,savannah,45,20,photos/029.jpg,Paul Donahue,CC BY-NC,https://www.inaturalist.org/observations/bd162e35-f29f-4633-bdae-fb714a8bb0d0
+30,common eland,291,plants,hoofed,savannah,65,20,photos/030.jpg,Diego Carús,CC0,https://www.inaturalist.org/observations/57c3a9a6-a07a-42d9-bd6d-ffbfb483a4e2
+31,greater kudu,206,plants,hoofed,savannah,65,20,photos/031.jpg,rguinness,CC BY-NC,https://www.inaturalist.org/observations/faafb8ce-75ae-4ffa-8122-a87435de01be
+32,lesser kudu,82,plants,hoofed,savannah,45,20,photos/032.jpg,Forest Botial-Jarvis,CC BY,https://www.inaturalist.org/observations/b94fdc9d-4aa5-4a85-a4d1-04687914d1dc
+33,nyala,101,plants,hoofed,savannah,60,20,photos/033.jpg,Diego Carús,CC0,https://www.inaturalist.org/observations/7d9128ed-6bbb-4e7a-abce-2c1cf735ffa8
+34,waterbuck,175,plants,hoofed,savannah,65,20,photos/034.jpg,Keith K. Crow,CC BY-NC,https://www.inaturalist.org/observations/876cec54-4da2-46d9-bf31-cb6c566a66c9
+35,lechwe,92,plants,hoofed,savannah,60,20,photos/035.jpg,lauriekoepke,CC BY-NC,https://www.inaturalist.org/observations/6a0ee703-8b89-4dc3-8c0b-399e79705bf1
+36,southern reedbuck,58,plants,hoofed,savannah,45,20,photos/036.jpg,tjeerd,CC BY-NC,https://www.inaturalist.org/observations/f560310d-7318-4d60-bb0b-351ef7a0e262
+37,roan antelope,234,plants,hoofed,savannah,75,20,photos/037.jpg,AMADOU BAHLEMAN FARID,CC BY-NC,https://www.inaturalist.org/observations/ebe80a7e-dcd4-4eff-912f-7ea28626bb78
+38,sable antelope,225,plants,hoofed,savannah,80,20,photos/038.jpg,Kirsten Skinner,CC BY-NC,https://www.inaturalist.org/observations/a32a389c-2785-4e47-bfad-fb6235bcdba5
+39,gerenuk,41,plants,hoofed,savannah,45,20,photos/039.jpg,desertnaturalist,CC BY,https://www.inaturalist.org/observations/ee94af15-1806-4a7f-b0da-0336b1f9c7a9
+40,klipspringer,13.0,plants,hoofed,savannah,35,20,photos/040.jpg,Billi Krochuk,CC BY,https://www.inaturalist.org/observations/3ee1e843-c10d-4018-b42a-1f533cbfb446
+41,steenbok,11.3,plants,hoofed,savannah,35,20,photos/041.jpg,Seig,CC BY,https://www.inaturalist.org/observations/f960bd47-1002-4dcc-a7b5-0a4fd1434d09
+42,dik-dik,4.8,plants,hoofed,savannah,30,20,photos/042.jpg,Bird Explorers,CC BY-NC,https://www.inaturalist.org/observations/e7379884-36bc-4ea7-a140-277ff934ec17
+43,oribi,17.2,plants,hoofed,savannah,25,20,photos/043.jpg,Simon Crameri,CC BY-NC,https://www.inaturalist.org/observations/9523dc50-dc54-4492-92ab-2b82f924cac2
+44,common duiker,18.5,plants,hoofed,savannah,25,20,photos/044.jpg,Peter Erb,CC BY-NC,https://www.inaturalist.org/observations/19243906-d1c0-46de-ab21-259f0df3a673
+45,grevy's zebra,384,plants,hoofed,savannah,25,20,photos/045.jpg,Vicki Wangui,CC BY-NC,https://www.inaturalist.org/observations/c74173fd-d653-4889-9a2e-c36fb6cc0f6b
+46,aardvark,56,meat,digger,savannah,45,30,photos/046.jpg,lynetterudman,CC BY-NC,https://www.inaturalist.org/observations/58da2e70-b1ef-45b2-862e-7296a06f2098
+47,ground pangolin,9.6,meat,digger,savannah,10,95,photos/047.jpg,David Bygott,CC BY-NC,https://www.inaturalist.org/observations/024ff884-6d7b-4e2b-a4d5-d36fcedaa062
+48,honey badger,10.0,meat,weasel,savannah,70,50,photos/048.jpg,Nigel Forshaw,CC BY-NC,https://www.inaturalist.org/observations/3a141bb5-60e6-4ec5-aa1e-02a30b30688a
+49,banded mongoose,1.3,meat,weasel,savannah,30,20,photos/049.jpg,Peter Vos,CC BY-NC,https://www.inaturalist.org/observations/ea9500a0-afde-457c-a8ff-02eac2cfee6f
+50,meerkat,0.776,meat,weasel,savannah,25,20,photos/050.jpg,magdastlucia,CC BY-NC,https://www.inaturalist.org/observations/031c0d6f-b877-4bf2-91cc-4726b9cf9023
+51,dwarf mongoose,0.275,meat,weasel,savannah,20,20,photos/051.jpg,Derek Groves,CC BY-NC,https://www.inaturalist.org/observations/3248f732-556d-44ca-b00c-e5558699bb21
+52,yellow mongoose,0.599,meat,weasel,savannah,25,20,photos/052.jpg,Patrick Delhalt,CC BY,https://www.inaturalist.org/observations/c4f7bb92-ba0f-4e11-aa53-04a5470e13b1
+53,olive baboon,17.7,plants,monkey,savannah,60,20,photos/053.jpg,Jesse Fagan,CC BY-NC,https://www.inaturalist.org/observations/4dc24e12-ec89-4823-8e21-53ff4300698d
+54,chacma baboon,17.7,plants,monkey,savannah,60,20,photos/054.jpg,Santie Bourquin,CC BY-NC,https://www.inaturalist.org/observations/a902995d-062d-4e8e-a550-d6658b574901
+55,vervet monkey,5.1,plants,monkey,savannah,30,20,photos/055.jpg,Jurga Motiejūnaitė,CC BY-NC,https://www.inaturalist.org/observations/ba81a4dd-7802-4d0f-8e1e-33a6d2c729a1
+56,patas monkey,7.7,plants,monkey,savannah,30,20,photos/056.jpg,ONG OeBenin,CC BY-NC,https://www.inaturalist.org/observations/fed75bf9-c45c-41f3-b578-4d19f79d426b
+57,cape porcupine,14.9,plants,rodent,savannah,90,60,photos/057.jpg,robin_de_bear,CC BY-NC,https://www.inaturalist.org/observations/d95631c3-425d-483c-b95d-586e514ba368
+58,springhare,2.8,plants,rodent,savannah,10,20,photos/058.jpg,Carmelo López Abad,CC BY-NC,https://www.inaturalist.org/observations/b669f7e2-9d0f-4f35-a8f2-f33870b80580
+59,rock hyrax,2.8,plants,rodent,savannah,25,20,photos/059.jpg,Quentin Groom,CC0,https://www.inaturalist.org/observations/39eb029f-9251-49a8-914f-d7eff0001267
+60,scrub hare,2.7,plants,hare,savannah,5,20,photos/060.jpg,fayne,CC BY-NC,https://www.inaturalist.org/observations/394c2852-5452-4cb4-8863-1370f5d19403
+61,cape ground squirrel,0.557,plants,rodent,savannah,10,20,photos/061.jpg,Elke Entenmann,CC BY-NC,https://www.inaturalist.org/observations/7242edf0-5ad0-4a6a-a67d-801a2dd9878d
+62,smith's bush squirrel,0.223,plants,rodent,savannah,10,20,photos/062.jpg,Jan Meerman,CC BY-NC,https://www.inaturalist.org/observations/f7487b76-65a1-403d-add2-add835b509c5
+63,ostrich,109,plants,running bird,savannah,50,10,photos/063.jpg,mrpdtaylor,CC BY-NC,https://www.inaturalist.org/observations/8f75b3bf-0531-4b2a-8b9a-0fddbfba1fc7
+64,secretarybird,3.9,meat,running bird,savannah,45,10,photos/064.jpg,Adam Kranz,CC0,https://www.inaturalist.org/observations/cdb1701a-5f7e-4c73-84b2-565e54344b3f
+65,kori bustard,10.9,meat,running bird,savannah,20,10,photos/065.jpg,Sheelagh Halsey,CC BY,https://www.inaturalist.org/observations/c1d32be8-35a4-4f4a-8530-9b4f2179acd6
+66,marabou stork,6.4,meat,wading bird,savannah,40,10,photos/066.jpg,ONG OeBenin,CC BY-NC,https://www.inaturalist.org/observations/4f7815c1-0f1c-416e-a7cc-64c2d98f6da5
+67,saddle-billed stork,6.2,meat,wading bird,savannah,40,10,photos/067.jpg,Terry Rosenmeier,CC BY-NC,https://www.inaturalist.org/observations/e91a7d6e-5e0d-459b-875f-5c72e2a198e8
+68,grey crowned crane,3.6,plants,wading bird,savannah,20,10,photos/068.jpg,mikeloomis,CC BY-NC,https://www.inaturalist.org/observations/d984a95c-0bd5-4d5e-b10c-fcc5766209d9
+69,helmeted guineafowl,1.4,plants,ground bird,savannah,10,10,photos/069.jpg,Kobus Visser,CC BY-NC,https://www.inaturalist.org/observations/084d4d5a-cbcc-45f5-ab05-7b479c7a5123
+70,white-backed vulture,5.4,meat,bird of prey,savannah,40,10,photos/070.jpg,Peter Archdale,CC BY,https://www.inaturalist.org/observations/daa74d65-23c9-476a-8229-a34979c4be86
+71,lappet-faced vulture,6.8,meat,bird of prey,savannah,50,10,photos/071.jpg,Gary Meaney,CC BY-NC,https://www.inaturalist.org/observations/3b291476-8062-4b5a-a761-27ccc962db34
+72,martial eagle,4.7,meat,bird of prey,savannah,60,10,photos/072.jpg,Sheelagh Halsey,CC BY,https://www.inaturalist.org/observations/bd7a7b74-2978-4d63-aabc-bced98ae9d5e
+73,tawny eagle,2.3,meat,bird of prey,savannah,50,10,photos/073.jpg,Richard Pockat,CC BY-NC,https://www.inaturalist.org/observations/10319790-d018-4386-8112-50fa15645e95
+74,bateleur,2.3,meat,bird of prey,savannah,50,10,photos/074.jpg,Denis Makhnovsky,CC BY-NC,https://www.inaturalist.org/observations/71fc73be-8c9b-4b9f-bab9-2cae6ef78b4a
+75,african fish eagle,2.8,meat,bird of prey,savannah,50,10,photos/075.jpg,scottisom,CC BY-NC,https://www.inaturalist.org/observations/4bbd6cd0-9836-4501-897b-7baef93a3984
+76,lilac-breasted roller,0.122,meat,small bird,savannah,5,10,photos/076.jpg,avocat,CC BY,https://www.inaturalist.org/observations/9c96d4a2-12b5-46ed-99b7-941cf75b1de3
+77,southern ground hornbill,3.9,meat,ground bird,savannah,35,10,photos/077.jpg,tanhk,CC BY-NC,https://www.inaturalist.org/observations/ce172e62-fe0b-43e4-88bc-de826bc901da
+78,yellow-billed hornbill,0.198,meat,small bird,savannah,10,10,photos/078.jpg,Colin Ralston,CC BY-NC,https://www.inaturalist.org/observations/1d85e504-551f-4d06-bdd3-c7da2c818f74
+79,superb starling,0.065,meat,small bird,savannah,5,10,photos/079.jpg,Annika Lindqvist,CC BY,https://www.inaturalist.org/observations/22b8c512-1492-42b0-b06f-39a09a0b4138
+80,hadada ibis,1.2,meat,wading bird,savannah,10,10,photos/080.jpg,Rino,CC BY-NC,https://www.inaturalist.org/observations/fc4c43e2-d80e-468e-96d2-bd8c71db2a63
+81,egyptian goose,1.9,plants,water bird,savannah,20,10,photos/081.jpg,Adriaan Buys,CC BY-NC,https://www.inaturalist.org/observations/8c649c03-f8ba-437c-9f87-f6a7def75217
+82,lesser flamingo,1.8,plants,wading bird,savannah,5,10,photos/082.jpg,Tersia,CC BY-NC,https://www.inaturalist.org/observations/9e24eced-7286-49e3-bc9e-57a086105088
+83,hamerkop,0.423,meat,wading bird,savannah,10,10,photos/083.jpg,Lance H Martin,CC BY-NC,https://www.inaturalist.org/observations/0c5162bd-5387-4d93-956c-7e9e43395449
+84,carmine bee-eater,0.054,meat,small bird,savannah,5,10,photos/084.jpg,uzima_de,CC BY-NC,https://www.inaturalist.org/observations/d74efda8-e719-4a6a-ba14-5ee1b68febef
+85,hoopoe,0.066,meat,small bird,savannah,5,10,photos/085.jpg,kooscl,CC BY-NC,https://www.inaturalist.org/observations/96e485f7-8327-493a-a1ed-58ab7dd4d468
+86,cattle egret,0.372,meat,wading bird,savannah,10,10,photos/086.jpg,Rob Westerduijn,CC BY-NC,https://www.inaturalist.org/observations/c58fe053-7660-466a-a2c2-8487941d42b3
+87,giant eagle-owl,2.2,meat,bird of prey,savannah,50,10,photos/087.jpg,markchar,CC BY-NC,https://www.inaturalist.org/observations/f359a664-0fd1-4501-9ee1-b90e38d2d65a
+88,blacksmith lapwing,0.156,meat,wading bird,savannah,10,10,photos/088.jpg,mogne,CC BY-NC,https://www.inaturalist.org/observations/b3fc55eb-bccd-458c-8a27-c8f48a9c59e6
+89,leopard tortoise,20,plants,turtle,savannah,5,90,photos/089.jpg,mettetron,CC BY-NC,https://www.inaturalist.org/observations/e1183b8a-51f9-4c00-bdc7-df663add1b7c
+90,nile monitor,2.8,meat,lizard,savannah,45,50,photos/090.jpg,Wilderness Safaris Botswana - Conservation Team,CC BY,https://www.inaturalist.org/observations/cfb902cf-89a6-4883-b251-4b423df95703
+91,rock monitor,8.0,meat,lizard,savannah,45,50,photos/091.jpg,Gerhard Diedericks,CC BY-NC,https://www.inaturalist.org/observations/926f6120-094d-4ea6-aca8-a3e17cafc76a
+92,red-headed agama,0.1,meat,lizard,savannah,5,30,photos/092.jpg,Eric,CC BY-NC,https://www.inaturalist.org/observations/ce385406-e536-4f87-a1d6-ffc21edb80c7
+93,puff adder,2.4,meat,snake,savannah,90,40,photos/093.jpg,Jan,CC BY-NC,https://www.inaturalist.org/observations/efad9283-c8e7-485c-b450-ec6f61497205
+94,african rock python,73,meat,snake,savannah,65,40,photos/094.jpg,tjeerd,CC BY-NC,https://www.inaturalist.org/observations/c46cfa0f-43f4-460e-b76c-59d45d55f5fc
+95,helmeted turtle,2.3,meat,turtle,savannah,15,85,photos/095.jpg,James McCulloch,CC BY-NC,https://www.inaturalist.org/observations/f05f2dc6-32b1-4b66-be5c-8cb7c738ee7c
+96,spurred tortoise,43,plants,turtle,savannah,15,95,photos/096.jpg,Ben Grizzle,CC BY-NC,https://www.inaturalist.org/observations/4794f39e-efd4-495d-ac52-a1651a28e7e2
+97,ground agama,0.014,meat,lizard,savannah,5,30,photos/097.jpg,Carmelo López Abad,CC BY-NC,https://www.inaturalist.org/observations/5231265f-4b25-4137-b505-5a5fd534e3d3
+98,crested francolin,0.355,plants,ground bird,savannah,10,10,photos/098.jpg,Greg Lasley,CC BY-NC,https://www.inaturalist.org/observations/7874ad9d-45f6-46af-a002-e23b9cebfbeb
+99,swainson's spurfowl,0.621,plants,ground bird,savannah,15,10,photos/099.jpg,Paul Donahue,CC BY-NC,https://www.inaturalist.org/observations/7c56608c-9a65-4dfd-928c-0f7b2e3a2a9f
+100,pied crow,0.56,meat,small bird,savannah,15,10,photos/100.jpg,Thomas Desloges,CC BY-NC,https://www.inaturalist.org/observations/36a2cf2e-8dba-4b5b-ba78-85c3d26b0dc1
+101,jaguar,81,meat,cat,jungle,70,20,photos/101.jpg,guyincognito,CC BY-NC,https://www.inaturalist.org/observations/4535d511-676a-4cc9-ad80-dd6b9c7ce410
+102,tiger,129,meat,cat,jungle,75,20,photos/102.jpg,Geetha Ramaswami,CC0,https://www.inaturalist.org/observations/a53e3472-d0ee-4d75-b62e-19bf38019813
+103,ocelot,10.5,meat,cat,jungle,40,20,photos/103.jpg,Paul Donahue,CC BY-NC,https://www.inaturalist.org/observations/c5f8c98e-5159-422e-84be-b3cd4e873c31
+104,margay,3.6,meat,cat,jungle,30,20,photos/104.jpg,Don Loarie,CC BY,https://www.inaturalist.org/observations/3dfd436f-3bc7-4a45-9011-b496eac9082e
+105,jaguarundi,7.0,meat,cat,jungle,30,20,photos/105.jpg,João Vitor Oliveira de Souza,CC BY,https://www.inaturalist.org/observations/e04abc61-2f9f-40b9-873b-9bea68db16d1
+106,bushbuck,43,plants,hoofed,both,25,20,photos/106.jpg,David Bygott,CC BY-NC,https://www.inaturalist.org/observations/542a3106-bd45-4189-8896-33dbc7fdade2
+107,gorilla,126,plants,ape,jungle,70,20,photos/107.jpg,Dérozier Violette,CC BY-NC,https://www.inaturalist.org/observations/c0423179-77f8-409f-98f1-17a44302a447
+108,mountain gorilla,140,plants,ape,jungle,70,20,photos/108.jpg,Andy Frank,CC BY-NC,https://www.inaturalist.org/observations/8081b6c2-3d4d-4b73-b359-853bf73d253c
+109,chimpanzee,45,plants,ape,jungle,65,20,photos/109.jpg,Jukka Jantunen,CC BY-NC,https://www.inaturalist.org/observations/9e50d8bb-4d0a-4b3e-b990-ca5ad0156f6d
+110,bornean orangutan,59,plants,ape,jungle,55,20,photos/110.jpg,Tom Kirschey,CC BY-NC,https://www.inaturalist.org/observations/cf1f59dc-324c-4f4d-bdb5-001af7dd7e80
+111,siamang,10.9,plants,ape,jungle,35,20,photos/111.jpg,Francesco Ricciardi,CC BY-NC,https://www.inaturalist.org/observations/209261c4-aca6-4828-bc5b-adc91620ddfc
+112,lar gibbon,6.2,plants,ape,jungle,30,20,photos/112.jpg,Phil Chaon,CC BY-NC,https://www.inaturalist.org/observations/91555d7f-6bad-4cb5-aa87-2375cbead92b
+113,guereza colobus,9.1,plants,monkey,jungle,25,20,photos/113.jpg,mattluizza,CC BY-NC,https://www.inaturalist.org/observations/96a3447c-529f-4c56-8149-4b39b11052b7
+114,proboscis monkey,13.4,plants,monkey,jungle,25,20,photos/114.jpg,Michael Barth,CC BY-NC,https://www.inaturalist.org/observations/bf289fc6-3684-4130-bac6-9f36fd509430
+115,mantled howler,5.7,plants,monkey,jungle,25,20,photos/115.jpg,Karo Carvajal,CC BY-NC,https://www.inaturalist.org/observations/b07d0435-77ef-41db-a9ac-d2bff22e5cf4
+116,red howler,6.4,plants,monkey,jungle,25,20,photos/116.jpg,batsoul,CC BY,https://www.inaturalist.org/observations/8e3d7e79-02df-4180-9d17-a3acfb7a56dd
+117,spider monkey,7.3,plants,monkey,jungle,25,20,photos/117.jpg,Bodo Nuñez Oberg,CC BY-NC,https://www.inaturalist.org/observations/7fabc5c5-5fa6-4dbc-9d6b-f24035e6110c
+118,white-faced capuchin,2.7,plants,monkey,jungle,25,20,photos/118.jpg,Gail Stovall,CC BY-NC,https://www.inaturalist.org/observations/780bd1d0-5efb-4ac0-8103-412cbb134aea
+119,tufted capuchin,2.6,plants,monkey,jungle,25,20,photos/119.jpg,Jessica Lynch Alfaro,CC BY-NC,https://www.inaturalist.org/observations/7bd62e7e-6a75-46d7-bef6-63ae087517f2
+120,squirrel monkey,0.837,plants,monkey,jungle,10,20,photos/120.jpg,geert6269,CC BY-NC,https://www.inaturalist.org/observations/a9a96b57-9f0b-45e5-87db-b037632eca4d
+121,golden lion tamarin,0.624,plants,monkey,jungle,10,20,photos/121.jpg,Tanja,CC BY-NC,https://www.inaturalist.org/observations/c8da6e99-14e3-46b4-a4e9-266342a5fd12
+122,cotton-top tamarin,0.446,plants,monkey,jungle,10,20,photos/122.jpg,gingerdamato,CC BY-NC,https://www.inaturalist.org/observations/6e4810c1-4c42-456b-bc9e-e0a5dcf50502
+123,pygmy marmoset,0.117,plants,monkey,jungle,5,20,photos/123.jpg,thibaut-pilatte,CC BY-NC,https://www.inaturalist.org/observations/e4ca3620-c1f1-4930-addd-f3b5260d6440
+124,silvered langur,7.1,plants,monkey,jungle,25,20,photos/124.jpg,John Clough,CC BY-NC,https://www.inaturalist.org/observations/c61ed13c-f7d4-4e17-b72f-7e3b8ed735dd
+125,long-tailed macaque,4.6,plants,monkey,jungle,40,20,photos/125.jpg,Carissa G,CC BY-NC,https://www.inaturalist.org/observations/4ec0da7d-078a-4593-9327-7a159b1cb694
+126,indri,8.2,plants,monkey,jungle,15,20,photos/126.jpg,Cin-Ty Lee,CC BY-NC,https://www.inaturalist.org/observations/07f33577-095a-4cfc-aeab-c5ee60841358
+127,ruffed lemur,3.7,plants,monkey,jungle,15,20,photos/127.jpg,K.A.Wickens,CC BY-NC,https://www.inaturalist.org/observations/a611f0b5-275b-4990-a2ef-09ee61ccf5e0
+128,brown-throated sloth,4.0,plants,sloth,jungle,20,20,photos/128.jpg,James Steamer,CC BY-NC,https://www.inaturalist.org/observations/afc991ff-4a91-4c06-b610-7a8d5504a70c
+129,two-toed sloth,4.2,plants,sloth,jungle,30,20,photos/129.jpg,Frances Tackaberry,CC BY-NC,https://www.inaturalist.org/observations/7b997798-bf22-4c29-a28a-534173dfbd86
+130,giant anteater,30,meat,digger,both,70,20,photos/130.jpg,Paul Steeves,CC BY-NC,https://www.inaturalist.org/observations/6883225a-af63-4b63-be9a-9e03169572eb
+131,southern tamandua,4.5,meat,digger,jungle,40,20,photos/131.jpg,Pedro Beja,CC BY-NC,https://www.inaturalist.org/observations/7bd85656-930b-4541-8835-cf0dfebc3f3a
+132,northern tamandua,4.2,meat,digger,jungle,40,20,photos/132.jpg,jsatler,CC BY-NC,https://www.inaturalist.org/observations/4cde7449-130e-4b88-8124-9ab110319340
+133,nine-banded armadillo,3.9,meat,digger,jungle,10,70,photos/133.jpg,Marcelo Calazans,CC BY-NC,https://www.inaturalist.org/observations/62bbc077-50d8-4d01-b6df-8f8e9c242c7c
+134,lowland tapir,225,plants,tapir,jungle,35,30,photos/134.jpg,sofianogales,CC BY-NC,https://www.inaturalist.org/observations/1dee84ca-413e-47ec-99a2-ede2de5ec01e
+135,baird's tapir,300,plants,tapir,jungle,35,30,photos/135.jpg,jorgedangel,CC BY-NC,https://www.inaturalist.org/observations/f09a4601-af7c-475f-b656-e3debee21373
+136,capybara,52,plants,rodent,jungle,35,20,photos/136.jpg,Esteban Martinez,CC BY-NC,https://www.inaturalist.org/observations/df8b5e55-7f51-4622-a71b-a06421db5325
+137,lowland paca,9.0,plants,rodent,jungle,25,20,photos/137.jpg,dava123,CC BY-NC,https://www.inaturalist.org/observations/b15149db-855c-4f0c-8d54-549c8bae89cd
+138,agouti,2.2,plants,rodent,jungle,15,20,photos/138.jpg,Miguel Álvaro Méndez,CC BY-NC,https://www.inaturalist.org/observations/db09fde9-aa1b-48e0-89e3-2fcf5a1fb642
+139,collared peccary,20,plants,pig,jungle,50,20,photos/139.jpg,biolsamuel,CC BY,https://www.inaturalist.org/observations/c1252c8f-3024-4f36-ab90-2d34f609c7cc
+140,white-lipped peccary,32,plants,pig,jungle,55,20,photos/140.jpg,Bernard Foy,CC BY-NC,https://www.inaturalist.org/observations/1978c45c-381e-4ba9-aef5-44632dc13ddb
+141,red brocket,23,plants,hoofed,jungle,25,20,photos/141.jpg,Reid Rumelt,CC BY-NC,https://www.inaturalist.org/observations/8879c879-a84b-46be-a0a5-754b59a8d78e
+142,bongo,271,plants,hoofed,jungle,65,20,photos/142.jpg,observateursalonga,CC BY-NC,https://www.inaturalist.org/observations/46fb8b59-9c52-40b0-abdf-e4013ca41eea
+143,blue duiker,4.9,plants,hoofed,jungle,30,20,photos/143.jpg,Christian Deschodt,CC BY-NC,https://www.inaturalist.org/observations/df7e4393-f2d6-42d6-a377-10cc9d7f2a94
+144,asian elephant,3220,plants,elephant,jungle,25,20,photos/144.jpg,Richard Blake,CC BY,https://www.inaturalist.org/observations/c31bd68b-1464-4f76-a0ec-c92bfd5ee281
+145,gaur,813,plants,hoofed,jungle,80,20,photos/145.jpg,connk,CC BY-NC,https://www.inaturalist.org/observations/b52b2191-9d02-4b68-89fa-9a265e78a27a
+146,banteng,683,plants,hoofed,jungle,75,20,photos/146.jpg,robbythai,CC BY-NC,https://www.inaturalist.org/observations/a0de2139-0f39-4d7e-93f5-a6489c247a93
+147,sambar deer,178,plants,hoofed,jungle,25,20,photos/147.jpg,elecommute,CC BY-NC,https://www.inaturalist.org/observations/d5a0b0d0-1a0c-40b7-b98f-67b02ce84d34
+148,muntjac,17.6,plants,hoofed,jungle,40,20,photos/148.jpg,Mark Bolnik,CC BY,https://www.inaturalist.org/observations/4a59d1b8-a048-4fd0-90d6-5b7233c8616f
+149,mouse-deer,3.9,plants,hoofed,jungle,10,20,photos/149.jpg,Carlos Sanchez,CC BY-NC,https://www.inaturalist.org/observations/84eb6661-9385-4e4a-a4d0-55483546cdb4
+150,bearded pig,103,plants,pig,jungle,60,20,photos/150.jpg,ml_ls,CC BY,https://www.inaturalist.org/observations/03fd8e3c-e342-4040-9d1e-b63d17832bf2
+151,red river hog,71,plants,pig,jungle,55,20,photos/151.jpg,pfaucher,CC BY-NC,https://www.inaturalist.org/observations/7ac13d97-d770-4325-a151-1a73580b63e9
+152,sun bear,46,plants,bear,jungle,70,20,photos/152.jpg,pfaucher,CC BY-NC,https://www.inaturalist.org/observations/db0a3f0b-dfbc-436c-a132-e1555ef7d0ac
+153,sloth bear,100,meat,bear,jungle,75,20,photos/153.jpg,antzheng,CC BY-NC,https://www.inaturalist.org/observations/af5abf9d-6378-40cc-a966-4671fa2c02af
+154,binturong,13.0,plants,cat,jungle,40,20,photos/154.jpg,pfaucher,CC BY-NC,https://www.inaturalist.org/observations/515aeff7-808b-41ca-a4a1-83ffef0f992b
+155,palm civet,3.2,plants,cat,jungle,25,20,photos/155.jpg,Firos AK,CC BY,https://www.inaturalist.org/observations/1d86f434-4d0a-4a31-bee3-543e17f1e027
+156,south american coati,4.0,plants,weasel,jungle,35,20,photos/156.jpg,Carlos Otávio Gussoni,CC BY,https://www.inaturalist.org/observations/673f2561-c053-445e-99ce-57cef946e312
+157,white-nosed coati,3.8,plants,weasel,jungle,35,20,photos/157.jpg,Criss Acuña,CC BY,https://www.inaturalist.org/observations/997a6acb-82b0-4a0d-ab11-e1ad6d7559f4
+158,kinkajou,2.4,plants,weasel,jungle,25,20,photos/158.jpg,Rich Kostecke,CC BY-NC,https://www.inaturalist.org/observations/e35fc903-0cb7-4860-8b26-bac9aae2c248
+159,tayra,4.1,meat,weasel,jungle,45,20,photos/159.jpg,desertnaturalist,CC BY,https://www.inaturalist.org/observations/5ef0fef4-3778-44b9-9ee3-d4a8dd17fad2
+160,giant otter,24,meat,weasel,jungle,60,20,photos/160.jpg,Pete Zivkov,CC BY-NC,https://www.inaturalist.org/observations/360c1d97-8506-44dd-887b-172c3bd34d15
+161,large flying fox,0.945,plants,bat,jungle,15,20,photos/161.jpg,Carmelo López Abad,CC BY-NC,https://www.inaturalist.org/observations/ab3c5cc6-7bbc-42eb-940d-9daa14bd662d
+162,common opossum,1.1,meat,rodent,jungle,25,20,photos/162.jpg,Martin Acosta,CC BY-NC,https://www.inaturalist.org/observations/6b0b09e1-bdb9-45c9-9e00-d20381aaf91a
+163,common marmoset,0.255,plants,monkey,jungle,5,20,photos/163.jpg,andretostes,CC BY-NC,https://www.inaturalist.org/observations/e7483b2c-b2fb-4410-8c11-dc6c564a927c
+164,harpy eagle,4.8,meat,bird of prey,jungle,65,10,photos/164.jpg,Michael Kielb,CC BY-NC,https://www.inaturalist.org/observations/10d8e286-9a00-447b-aa1e-00d134307d10
+165,scarlet macaw,1.0,plants,parrot,jungle,25,10,photos/165.jpg,rolandwirth,CC BY-NC,https://www.inaturalist.org/observations/0e6a6678-d34f-49c3-88d1-55ebbb8129e0
+166,blue-and-yellow macaw,1.1,plants,parrot,jungle,25,10,photos/166.jpg,cemango,CC BY-NC,https://www.inaturalist.org/observations/a07191bd-36e7-4003-8bc1-5ca1ebd8ba6e
+167,red-and-green macaw,1.2,plants,parrot,jungle,25,10,photos/167.jpg,Carmelo López Abad,CC BY-NC,https://www.inaturalist.org/observations/4a599305-7a0d-4457-a2b5-0a915ceff1cf
+168,hyacinth macaw,1.4,plants,parrot,jungle,30,10,photos/168.jpg,Francisco Severo Neto,CC BY-NC,https://www.inaturalist.org/observations/5f1592df-9c6c-4962-9fe9-2d41c7ef40e2
+169,toco toucan,0.618,plants,small bird,jungle,15,10,photos/169.jpg,Paul Donahue,CC BY-NC,https://www.inaturalist.org/observations/c738bdae-7697-4467-865b-fc5eba982749
+170,keel-billed toucan,0.43,plants,small bird,jungle,15,10,photos/170.jpg,Liam O'Brien,CC BY-NC,https://www.inaturalist.org/observations/97bc7a57-e9dd-4373-83f5-06c86d6580b3
+171,great hornbill,2.9,plants,small bird,jungle,25,10,photos/171.jpg,benbarca,CC BY-NC,https://www.inaturalist.org/observations/afcfa073-a25b-4e17-bae3-2e5c53e73409
+172,rhinoceros hornbill,2.4,plants,small bird,jungle,25,10,photos/172.jpg,heliastes21,CC BY-NC,https://www.inaturalist.org/observations/616588e2-f7ff-4505-936e-708a2f2cc1b8
+173,oriental pied hornbill,0.775,plants,small bird,jungle,15,10,photos/173.jpg,esfir,CC BY-NC,https://www.inaturalist.org/observations/6aba6d58-19c0-4956-92db-13a8b8e8c7fb
+174,southern cassowary,44,plants,running bird,jungle,70,10,photos/174.jpg,Ian D B Moodie,CC BY-NC,https://www.inaturalist.org/observations/1c9cb40f-a442-4f43-98e2-9c443967e651
+175,hoatzin,0.793,plants,ground bird,jungle,10,10,photos/175.jpg,Justyn Stahl,CC BY-NC,https://www.inaturalist.org/observations/a2e3cc11-6eb7-4eba-9d7d-e59028f3b954
+176,resplendent quetzal,0.206,plants,small bird,jungle,5,10,photos/176.jpg,Wendy Feltham,CC BY-NC,https://www.inaturalist.org/observations/a8a57f52-cb50-403c-a747-e1e8bf5f38e5
+177,great curassow,4.1,plants,ground bird,jungle,10,10,photos/177.jpg,Jeff Steele,CC BY-NC,https://www.inaturalist.org/observations/a1c3d533-1684-471f-8086-7e63a5d03d98
+178,red junglefowl,0.912,plants,ground bird,jungle,20,10,photos/178.jpg,Liu JimFood,CC BY-NC,https://www.inaturalist.org/observations/0917546e-c5c0-45a5-8b5d-57e956b7c520
+179,indian peafowl,4.1,plants,ground bird,jungle,20,10,photos/179.jpg,subhashc,CC BY-NC,https://www.inaturalist.org/observations/644ded15-a15b-4d4b-bbbb-573c39361a46
+180,king vulture,3.4,meat,bird of prey,jungle,40,10,photos/180.jpg,Pirataber,CC BY,https://www.inaturalist.org/observations/d1fa13c5-b7c8-417e-bd2f-92eeb4b06aed
+181,grey parrot,0.333,plants,parrot,jungle,20,10,photos/181.jpg,Annika Lindqvist,CC BY,https://www.inaturalist.org/observations/13e39810-bc1a-4adc-9f38-2210212c25a9
+182,sunbittern,0.223,meat,wading bird,jungle,10,10,photos/182.jpg,Tom Horton,CC BY-NC,https://www.inaturalist.org/observations/4e26a419-b84d-491a-9177-b4e37033e85e
+183,spectacled owl,0.862,meat,bird of prey,jungle,40,10,photos/183.jpg,sandradennis,CC BY-NC,https://www.inaturalist.org/observations/0c40da7d-cebc-4080-b6c8-ce499413b8a1
+184,montezuma oropendola,0.285,plants,small bird,jungle,10,10,photos/184.jpg,Gera Guzman,CC BY-NC,https://www.inaturalist.org/observations/45b18c9c-1f78-4ab8-b2c4-754461515f62
+185,great argus,2.3,plants,ground bird,jungle,10,10,photos/185.jpg,Bob McDougall,CC BY-NC,https://www.inaturalist.org/observations/787c1b8d-e1f4-411b-a169-ee72f1c8873e
+186,crested guan,2.1,plants,ground bird,jungle,10,10,photos/186.jpg,SpyingNaturalist,CC BY-NC,https://www.inaturalist.org/observations/7edd84c3-873b-41d2-8ee7-3f75310da402
+187,green anaconda,98,meat,snake,jungle,70,40,photos/187.jpg,Shannon DeVaney,CC BY-NC,https://www.inaturalist.org/observations/d5df5421-13af-4843-9c3c-1a78b189f668
+188,boa constrictor,10.6,meat,snake,jungle,50,40,photos/188.jpg,Cat Abbott,CC BY-NC,https://www.inaturalist.org/observations/17c818e1-41ce-4620-bbd8-2715cd5c4d08
+189,reticulated python,32,meat,snake,jungle,65,40,photos/189.jpg,bocah,CC BY-NC,https://www.inaturalist.org/observations/d7b10312-3b30-4051-8722-afd9f9adc3b0
+190,king cobra,8.0,meat,snake,jungle,90,40,photos/190.jpg,Tommy,CC BY-NC,https://www.inaturalist.org/observations/f3178eac-b6ee-4048-923c-20b85b036d24
+191,green iguana,1.5,plants,lizard,jungle,30,40,photos/191.jpg,José Luis Barberán,CC BY-NC,https://www.inaturalist.org/observations/e1ff927d-56e8-4f20-8b9a-14f81d598aaf
+192,green basilisk,0.066,meat,lizard,jungle,5,30,photos/192.jpg,alexcollange,CC BY-NC,https://www.inaturalist.org/observations/31ca33cb-e70d-4a1f-956d-5b878595a1f1
+193,common basilisk,0.225,meat,lizard,jungle,5,30,photos/193.jpg,kdlafferty,CC BY-NC,https://www.inaturalist.org/observations/806e7323-a2de-4a28-97ee-20373746ab34
+194,water monitor,4.3,meat,lizard,jungle,45,50,photos/194.jpg,Yu Jun,CC BY-NC,https://www.inaturalist.org/observations/fb811688-b55b-4127-8c6a-120750c796e6
+195,spectacled caiman,10.9,meat,crocodile,jungle,80,80,photos/195.jpg,"Alexander Harman, Ph.D.",CC BY-NC,https://www.inaturalist.org/observations/03ce4e4e-180b-49bf-8473-02936ec55820
+196,black caiman,82,meat,crocodile,jungle,95,80,photos/196.jpg,Frank Dietze,CC BY,https://www.inaturalist.org/observations/d0338c13-8e21-48d8-919b-bbf64bb1bf62
+197,fer-de-lance,1.0,meat,snake,jungle,90,40,photos/197.jpg,stinnc,CC BY-NC,https://www.inaturalist.org/observations/ce7720bd-257b-431d-aaf9-c916ab0c4ddd
+198,gaboon viper,2.4,meat,snake,jungle,90,40,photos/198.jpg,Nick Schaller,CC BY,https://www.inaturalist.org/observations/903bc395-8c53-47f0-91e5-53bd18296a5f
+199,red-footed tortoise,2.0,plants,turtle,jungle,5,90,photos/199.jpg,Justyn Stahl,CC BY-NC,https://www.inaturalist.org/observations/42b779cb-5830-4fa1-aa49-66e94817a8af
+200,wallace's flying dragon,0.008,meat,lizard,jungle,5,30,photos/200.jpg,Colin Trainor,CC BY-NC,https://www.inaturalist.org/observations/2c993a41-8213-4794-b128-840e38c64229
